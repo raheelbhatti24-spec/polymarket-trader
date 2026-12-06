@@ -4240,5 +4240,14 @@
     "exit_price": 0.6258,
     "exit_time": "2026-12-05T21:47:37.805137",
     "pnl": 6.33
+  },
+  {
+    "trade_id": 355,
+    "condition_id": "0x9876543210fedcba",
+    "question": "Will Solana close above $100 today?",
+    "action": "BUY",
+    "entry_price": 0.3488,
+    "entry_time": "2026-12-06T11:57:47.126002",
+    "status": "open"
   }
 ]
