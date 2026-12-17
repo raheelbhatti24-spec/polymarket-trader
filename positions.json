@@ -1,10 +1,4 @@
 {
-  "0x1234567890abcdef": {
-    "entry_price": 0.3448,
-    "entry_time": "2026-11-05T19:00:48.054145",
-    "question": "Will Bitcoin close above $45,000 today?",
-    "shares": 29.00232018561485
-  },
   "0xabcdef1234567890": {
     "entry_price": 0.2539,
     "entry_time": "2026-11-17T11:39:06.025447",

@@ -4182,7 +4182,10 @@
     "action": "BUY",
     "entry_price": 0.3448,
     "entry_time": "2026-11-05T19:00:48.054145",
-    "status": "open"
+    "status": "closed",
+    "exit_price": 0.6331,
+    "exit_time": "2026-12-17T07:39:25.532966",
+    "pnl": 8.36
   },
   {
     "trade_id": 350,
