@@ -10,5 +10,11 @@
     "entry_time": "2026-12-15T03:20:07.297156",
     "question": "Will Solana close above $100 today?",
     "shares": 28.901734104046245
+  },
+  "0x1234567890abcdef": {
+    "entry_price": 0.3833,
+    "entry_time": "2026-12-18T08:19:24.160012",
+    "question": "Will Bitcoin close above $45,000 today?",
+    "shares": 26.089225150013046
   }
 }
