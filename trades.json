@@ -4296,6 +4296,9 @@
     "action": "BUY",
     "entry_price": 0.3792,
     "entry_time": "2026-12-20T00:38:43.338101",
-    "status": "open"
+    "status": "closed",
+    "exit_price": 0.6275,
+    "exit_time": "2026-12-23T01:46:45.949152",
+    "pnl": 6.55
   }
 ]
