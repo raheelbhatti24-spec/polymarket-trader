@@ -4,5 +4,11 @@
     "entry_time": "2026-12-18T08:19:24.160012",
     "question": "Will Bitcoin close above $45,000 today?",
     "shares": 26.089225150013046
+  },
+  "0xabcdef1234567890": {
+    "entry_price": 0.3219,
+    "entry_time": "2026-12-26T06:43:45.888090",
+    "question": "Will Ethereum close above $2,500 today?",
+    "shares": 31.065548306927614
   }
 }
