@@ -4312,5 +4312,14 @@
     "entry_price": 0.3219,
     "entry_time": "2026-12-26T06:43:45.888090",
     "status": "open"
+  },
+  {
+    "trade_id": 361,
+    "condition_id": "0x9876543210fedcba",
+    "question": "Will Solana close above $100 today?",
+    "action": "BUY",
+    "entry_price": 0.3018,
+    "entry_time": "2026-12-28T05:56:43.018246",
+    "status": "open"
   }
 ]

@@ -10,5 +10,11 @@
     "entry_time": "2026-12-26T06:43:45.888090",
     "question": "Will Ethereum close above $2,500 today?",
     "shares": 31.065548306927614
+  },
+  "0x9876543210fedcba": {
+    "entry_price": 0.3018,
+    "entry_time": "2026-12-28T05:56:43.018246",
+    "question": "Will Solana close above $100 today?",
+    "shares": 33.13452617627568
   }
 }
