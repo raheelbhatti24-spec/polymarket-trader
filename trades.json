@@ -4324,5 +4324,14 @@
     "entry_price": 0.3018,
     "entry_time": "2026-12-28T05:56:43.018246",
     "status": "open"
+  },
+  {
+    "trade_id": 362,
+    "condition_id": "0x1234567890abcdef",
+    "question": "Will Bitcoin close above $45,000 today?",
+    "action": "BUY",
+    "entry_price": 0.3491,
+    "entry_time": "2026-12-29T15:58:42.928079",
+    "status": "open"
   }
 ]
